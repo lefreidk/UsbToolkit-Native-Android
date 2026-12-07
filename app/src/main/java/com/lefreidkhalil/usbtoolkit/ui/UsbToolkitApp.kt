@@ -622,7 +622,7 @@ private fun QuickToolsGrid(
     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             QuickToolTile("Bootable USB", "GPT, UEFI & raw write", Icons.Outlined.Upload, UsbColors.Lime, UsbColors.LimeContainer, onOpenBootable, Modifier.weight(1f))
-            QuickToolTile("USB Manager", "OTG & SCSI blocks", Icons.Outlined.HardDrive, UsbColors.Blue, UsbColors.BlueContainer, onOpenDevices, Modifier.weight(1f))
+            QuickToolTile("USB Manager", "OTG & SCSI blocks", Icons.Outlined.Storage, UsbColors.Blue, UsbColors.BlueContainer, onOpenDevices, Modifier.weight(1f))
         }
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             QuickToolTile("ISO & Hash", "ISO-9660 & SHA-256", Icons.Outlined.VerifiedUser, UsbColors.Blue, UsbColors.BlueContainer, onOpenHash, Modifier.weight(1f))
