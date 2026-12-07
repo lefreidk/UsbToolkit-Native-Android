@@ -1,0 +1,5 @@
+<resources>
+    <color name="usb_bg">#0B0F12</color>
+    <color name="usb_surface">#12191F</color>
+    <color name="usb_lime">#C1F477</color>
+</resources>

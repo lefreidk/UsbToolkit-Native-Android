@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.UsbToolkit.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/usb_bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_round</item>
+        <item name="postSplashScreenTheme">@style/Theme.UsbToolkit.Main</item>
+    </style>
+
+    <style name="Theme.UsbToolkit.Main" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:statusBarColor">@color/usb_bg</item>
+        <item name="android:navigationBarColor">@color/usb_surface</item>
+    </style>
+</resources>
